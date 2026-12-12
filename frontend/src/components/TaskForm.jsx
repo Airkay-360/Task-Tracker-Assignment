@@ -25,7 +25,7 @@ export default function TaskForm({ onTaskCreated }) {
       setPriority('Medium');
       setSuccessMessage('Task successfully added!');
     } catch (err) {
-      setError('Failed to save task.');
+      setError(err.message || 'Failed to save task.');
     } finally {
       setIsSaving(false);
     }
